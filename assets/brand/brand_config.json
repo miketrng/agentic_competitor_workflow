@@ -1,0 +1,15 @@
+{
+  "company_name": "Palantir",
+  "logo_path": "assets/brand/Palantir_logo_PNG1.png",
+  "colors": {
+    "primary": "#1d1d1f",
+    "secondary": "#6e6e73",
+    "accent": "#8e8e93",
+    "text": "#1d1d1f",
+    "background": "#ffffff"
+  },
+  "fonts": {
+    "heading": {"family": "Avenir Next", "file": null},
+    "body": {"family": "Avenir Next", "file": null}
+  }
+}

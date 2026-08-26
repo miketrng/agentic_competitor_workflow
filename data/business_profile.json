@@ -1,0 +1,10 @@
+{
+  "name": "Palantir",
+  "industry": "AI transformation consulting",
+  "offering": "End-to-end AI transformation consulting: audits a client's business operations from start to finish, then designs and builds a mix of deterministic and non-deterministic AI-driven workflows to make the business more efficient.",
+  "target_customer": "Companies with 100+ employees and $10M+ in annual revenue",
+  "usp": "Goes beyond advice into hands-on implementation — maps the client's full operational workflow, then builds and deploys the actual AI systems (not just a strategy deck), aimed squarely at hard metrics: lower headcount cost, higher output per employee, higher revenue per employee, fewer bottlenecks, and fewer repetitive manual tasks.",
+  "pricing_model": "Custom package pricing scoped per engagement (consulting + AI implementation bundled); no fixed rate card",
+  "market": "General / not restricted to a single industry vertical or region",
+  "known_competitors": []
+}
